@@ -42,7 +42,7 @@ env/
 Thumbs.db
 
 # Dify Plugin
-*.difypkg
+# *.difypkg (uncomment to ignore plugin packages)
 
 # Logs
 *.log
